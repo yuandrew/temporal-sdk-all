@@ -1,0 +1,51 @@
+[submodule "documentation"]
+	path = documentation
+	url = https://github.com/temporalio/documentation.git
+[submodule "features"]
+	path = features
+	url = https://github.com/temporalio/features.git
+[submodule "samples-dotnet"]
+	path = samples-dotnet
+	url = https://github.com/temporalio/samples-dotnet.git
+[submodule "samples-go"]
+	path = samples-go
+	url = https://github.com/temporalio/samples-go.git
+[submodule "samples-java"]
+	path = samples-java
+	url = https://github.com/temporalio/samples-java.git
+[submodule "samples-python"]
+	path = samples-python
+	url = https://github.com/temporalio/samples-python.git
+[submodule "samples-ruby"]
+	path = samples-ruby
+	url = https://github.com/temporalio/samples-ruby.git
+[submodule "samples-typescript"]
+	path = samples-typescript
+	url = https://github.com/temporalio/samples-typescript.git
+[submodule "sdk-core"]
+	path = sdk-core
+	url = https://github.com/temporalio/sdk-core.git
+[submodule "sdk-dotnet"]
+	path = sdk-dotnet
+	url = https://github.com/temporalio/sdk-dotnet.git
+[submodule "sdk-go"]
+	path = sdk-go
+	url = https://github.com/temporalio/sdk-go.git
+[submodule "sdk-java"]
+	path = sdk-java
+	url = https://github.com/temporalio/sdk-java.git
+[submodule "sdk-python"]
+	path = sdk-python
+	url = https://github.com/temporalio/sdk-python.git
+[submodule "sdk-ruby"]
+	path = sdk-ruby
+	url = https://github.com/temporalio/sdk-ruby.git
+[submodule "sdk-typescript"]
+	path = sdk-typescript
+	url = https://github.com/temporalio/sdk-typescript.git
+[submodule "temporal"]
+	path = temporal
+	url = https://github.com/temporalio/temporal.git
+[submodule "cli"]
+	path = cli
+	url = https://github.com/temporalio/cli.git
